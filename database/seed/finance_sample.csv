@@ -1,0 +1,11 @@
+date,account,category,amount,txn_type
+2024-01-01,Operating,Software,2400.00,debit
+2024-01-01,Marketing,Ads,12500.00,debit
+2024-01-02,COGS,Servers,3500.00,debit
+2024-01-02,Operating,Office,420.00,debit
+2024-01-03,R&D,Software,800.00,debit
+2024-01-03,Operating,Refunds,1500.00,debit
+2024-01-04,Marketing,Travel,2100.00,debit
+2024-01-04,Tax,Salaries,50000.00,debit
+2024-01-05,Payroll,Salaries,75000.00,debit
+2024-01-05,Operating,Software,1200.00,credit
